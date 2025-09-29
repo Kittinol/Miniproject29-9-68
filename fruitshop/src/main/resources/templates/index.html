@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Fruit Shop</title>
+</head>
+<body>
+<h1>Fruit Shop</h1>
+
+<form action="/add" method="post">
+  <input type="text" name="name" placeholder="Fruit name" required>
+  <input type="number" name="price" placeholder="Price" required>
+  <input type="number" name="stock" placeholder="Stock" required>
+  <button type="submit">Add Fruit</button>
+</form>
+
+<h2>Fruit List</h2>
+<ul>
+  <li th:each="fruit : ${fruits}">
+    <span th:text="${fruit.name}"></span> -
+    <span th:text="${fruit.price}"></span> ฿ -
+    <span th:text="${fruit.stock}"></span> ชิ้น
+  </li>
+</ul>
+</body>
+</html>
