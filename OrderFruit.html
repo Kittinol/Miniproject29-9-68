@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="OrderFruit.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="contact-info">
+                <p>Telephone : 0654203273</p>
+                <a href="https://line.me/ti/p/@FruitForYou">Line : @FruitForYou</a>
+                <a href="https://www.facebook.com/FruitForYou">Facebook : FruitForYou</a>
+            </div>
+
+            <div class="shopping-cart">
+                <img src="https://static.vecteezy.com/system/resources/previews/027/381/351/non_2x/shopping-cart-icon-shopping-trolley-icon-shopping-cart-logo-container-for-goods-and-products-economics-symbol-design-elements-basket-symbol-silhouette-retail-design-elements-vector.jpg"
+                    alt="shopping cart">
+                <a href="ShopingCart.html">ตะกร้าสินค้า</a>
+            </div>
+
+            <div class="login-register">
+                <a href="login.html">Login?</a>
+                <a href="register.html">Register?</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="catagory-box">
+            <p>CATAGORY</p>
+            <div class="catagory">
+                <li><a href="">BESTSELLER</a></li>
+                <li><a href="">ผลไม้ปลีก</a></li>
+                <li><a href="">ผลไม้ส่ง</a></li>
+                <li><a href="">กระเช้าผลไม้</a></li>
+                <li><a href="">แอปเปิ้ล</a></li>
+                <li><a href="">ส้ม</a></li>
+                <li><a href="">สาลี่</a></li>
+                <li><a href="">องุ่น</a></li>
+                <li><a href="">เชอร์รี่</a></li>
+                <li><a href="">สตรอเบอร์รี่</a></li>
+                <li><a href="">บลูเบอร์รี่</a></li>
+                <li><a href="">กีวี่</a></li>
+                <li><a href="">อะโวคาโด</a></li>
+                <li><a href="">ลูกพลับ</a></li>
+                <li><a href="">ลูกพีช</a></li>
+                <li><a href="">ลูกไหน</a></li>
+                <li><a href="">ทับทิม</a></li>
+                <li><a href="">แก้วมังกร</a></li>
+                <li><a href="">แตงเมล่อน</a></li>
+                <li><a href="">พุทรา</a></li>
+                <li><a href="">อินทผาลัม</a></li>
+                </ul>
+
+            </div>
+        </div>
+         <div class="container-box">
+                <div class="fruit-box">
+                    <img src="https://fruitage.in.th/wp-content/uploads/2020/04/avo2-300x300.jpg" alt="">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, nulla?</p>
+                    <div class="show-recommend">
+                        <p>เลือกจำนวน</p>
+                        <select>
+                            <option value="1 ลูก 89 บาท">1 ลูก 89 บาท</option>
+                            <option value="10 ลูก 799 บาท">10 ลูก 799 บาท</option>
+                            <option value="30 ลูก 1890 บาท">30 ลูก 1890 บาท</option>
+                        </select>
+                        <input type="button" value="fruit-rec1" class="add-to-cart" onclick="addToCart(this)">
+                        <script>
+                            function addToCart(button) {
+                                const container = button.closest('.fruit-box');
+                                const select = container.querySelector('select');
+                                const amount = select.value;
+                                const imageURL = container.querySelector('img').src;
+
+                                // เก็บใน localStorage
+                                localStorage.setItem('selectedAmount', amount);
+                                localStorage.setItem('selectedImage', imageURL);
+
+                                // ไปหน้า ShopingCart.html
+                                window.location.href = 'ShopingCart.html';
+                            }
+                        </script>
+
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-box">
+                <div class="fruit-box">
+                    <img src="https://fruitage.in.th/wp-content/uploads/2021/03/138029182_2806583399657004_7973316043828038447_o-300x300.jpg"
+                        alt="">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, nulla?</p>
+                    <div class="show-recommend">
+                        <p>เลือกจำนวน</p>
+                        <select>
+                            <option value="1 แพค 119 บาท">1 แพค 119 บาท</option>
+                            <option value="4 แพค 459 บาท">4 แพค 459 บาท</option>
+                            <option value="10 แพค 990 บาท">10 แพค 990 บาท</option>
+                        </select>
+                        <input type="button" value="fruit-rec2" class="add-to-cart" onclick="addToCart(this)">
+                        <script>
+                            function addToCart(button) {
+                                const container = button.closest('.fruit-box');
+                                const select = container.querySelector('select');
+                                const amount = select.value;
+                                const imageURL = container.querySelector('img').src;
+
+                                // เก็บใน localStorage
+                                localStorage.setItem('selectedAmount', amount);
+                                localStorage.setItem('selectedImage', imageURL);
+
+                                // ไปหน้า ShopingCart.html
+                                window.location.href = 'ShopingCart.html';
+                            }
+                        </script>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container-box">
+                <div class="fruit-box">
+                    <img src="https://fruitage.in.th/wp-content/uploads/2020/04/%E0%B8%AA%E0%B9%89%E0%B8%A11-300x300.jpg"
+                        alt="">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, nulla?</p>
+                    <div class="show-recommend">
+                        <p>เลือกจำนวน</p>
+                        <select>
+                            <option value="6 ลูก 290 บาท">6 ลูก 290 บาท</option>
+                            <option value="18 ลูก 749 บาท">18 ลูก 749 บาท</option>
+                            <option value="42 ลูก 1290 บาท">42 ลูก 1290 บาท</option>
+                        </select>
+                        <input type="button" value="fruit-rec3" class="add-to-cart" onclick="addToCart(this)">
+                        <script>
+                            function addToCart(button) {
+                                const container = button.closest('.fruit-box');
+                                const select = container.querySelector('select');
+                                const amount = select.value;
+                                const imageURL = container.querySelector('img').src;
+
+                                // เก็บใน localStorage
+                                localStorage.setItem('selectedAmount', amount);
+                                localStorage.setItem('selectedImage', imageURL);
+
+                                // ไปหน้า ShopingCart.html
+                                window.location.href = 'ShopingCart.html';
+                            }
+                        </script>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container-box">
+                <div class="fruit-box">
+                    <img src="https://fruitage.in.th/wp-content/uploads/2021/03/Man1-300x300.jpg" alt="">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, nulla?</p>
+                    <div class="show-recommend">
+                        <p>เลือกจำนวน</p>
+                        <select>
+                            <option value="10 ลูก 89 บาท">10 ลูก 89 บาท</option>
+                            <option value="50 ลูก 799 บาท">50 ลูก 799 บาท</option>
+                            <option value="100 ลูก 1890 บาท">100 ลูก 1890 บาท</option>
+                        </select>
+                        <input type="button" value="fruit-rec4" class="add-to-cart" onclick="addToCart(this)">
+                        <script>
+                            function addToCart(button) {
+                                const container = button.closest('.fruit-box');
+                                const select = container.querySelector('select');
+                                const amount = select.value;
+                                const imageURL = container.querySelector('img').src;
+
+                                // เก็บใน localStorage
+                                localStorage.setItem('selectedAmount', amount);
+                                localStorage.setItem('selectedImage', imageURL);
+
+                                // ไปหน้า ShopingCart.html
+                                window.location.href = 'ShopingCart.html';
+                            }
+                        </script>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="container-box">
+                <div class="fruit-box">
+                    <img src="https://fruitage.in.th/wp-content/uploads/2021/09/131147722_2785871065061571_7253817497370981125_o-min-300x300.jpg"
+                        alt="">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, nulla?</p>
+                    <div class="show-recommend">
+                        <p>เลือกจำนวน</p>
+                        <select>
+                            <option value="10 ลูก 89 บาท">10 ลูก 89 บาท</option>
+                            <option value="50 ลูก 799 บาท">50 ลูก 799 บาท</option>
+                            <option value="100 ลูก 1890 บาท">100 ลูก 1890 บาท</option>
+                        </select>
+                        <input type="button" value="fruit-rec5" class="add-to-cart" onclick="addToCart(this)">
+                        <script>
+                            function addToCart(button) {
+                                const container = button.closest('.fruit-box');
+                                const select = container.querySelector('select');
+                                const amount = select.value;
+                                const imageURL = container.querySelector('img').src;
+
+                                // เก็บใน localStorage
+                                localStorage.setItem('selectedAmount', amount);
+                                localStorage.setItem('selectedImage', imageURL);
+
+                                // ไปหน้า ShopingCart.html
+                                window.location.href = 'ShopingCart.html';
+                            }
+                        </script>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-box">
+                <div class="fruit-box">
+                    <img src="https://fruitage.in.th/wp-content/uploads/2019/01/envy2-300x300.jpg" alt="">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, nulla?</p>
+                    <div class="show-recommend">
+                        <p>เลือกจำนวน</p>
+                        <select>
+                            <option value="10 ลูก 89 บาท">10 ลูก 89 บาท</option>
+                            <option value="50 ลูก 799 บาท">50 ลูก 799 บาท</option>
+                            <option value="100 ลูก 1890 บาท">100 ลูก 1890 บาท</option>
+                        </select>
+                        <input type="button" value="fruit-rec6" class="add-to-cart" onclick="addToCart(this)">
+                        <script>
+                            function addToCart(button) {
+                                const container = button.closest('.fruit-box');
+                                const select = container.querySelector('select');
+                                const amount = select.value;
+                                const imageURL = container.querySelector('img').src;
+
+                                // เก็บใน localStorage
+                                localStorage.setItem('selectedAmount', amount);
+                                localStorage.setItem('selectedImage', imageURL);
+
+                                // ไปหน้า ShopingCart.html
+                                window.location.href = 'ShopingCart.html';
+                            }
+                        </script>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-box">
+                <div class="fruit-box">
+                    <img src="https://fruitage.in.th/wp-content/uploads/2021/09/c729e6e4a350bb0fae4dbc2409a9df6eb_4620693218531615556_210913_0002-1.jpg" alt="">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, nulla?</p>
+                    <div class="show-recommend">
+                        <p>เลือกจำนวน</p>
+                        <select>
+                            <option value="1 ลูก 69 บาท">1 ลูก 69 บาท</option>
+                            <option value="10 ลูก 590 บาท">10 ลูก 590 บาท</option>
+                            <option value="35 ลูก 1690 บาท">35 ลูก 1690 บาท</option>
+                        </select>
+                        <input type="button" value="fruit-rec7" class="add-to-cart" onclick="addToCart(this)">
+                        <script>
+                            function addToCart(button) {
+                                const container = button.closest('.fruit-box');
+                                const select = container.querySelector('select');
+                                const amount = select.value;
+                                const imageURL = container.querySelector('img').src;
+
+                                // เก็บใน localStorage
+                                localStorage.setItem('selectedAmount', amount);
+                                localStorage.setItem('selectedImage', imageURL);
+
+                                // ไปหน้า ShopingCart.html
+                                window.location.href = 'ShopingCart.html';
+                            }
+                        </script>
+
+                    </div>
+                </div>
+                
+                <div class="container-box">
+                <div class="fruit-box">
+                    <img src="https://fruitage.in.th/wp-content/uploads/2021/09/66898-600x750.jpg" alt="">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi, nulla?</p>
+                    <div class="show-recommend">
+                        <p>เลือกจำนวน</p>
+                        <select>
+                            <option value="1 ลูก 139 บาท">1 ลูก 139 บาท</option>
+                            <option value="10 ลูก 1290 บาท">10 ลูก 1290 บาท</option>
+                            <option value="35 ลูก 2690 บาท">35 ลูก 2690 บาท</option>
+                        </select>
+                        <input type="button" value="fruit-rec8" class="add-to-cart" onclick="addToCart(this)">
+                        <script>
+                            function addToCart(button) {
+                                const container = button.closest('.fruit-box');
+                                const select = container.querySelector('select');
+                                const amount = select.value;
+                                const imageURL = container.querySelector('img').src;
+
+                                // เก็บใน localStorage
+                                localStorage.setItem('selectedAmount', amount);
+                                localStorage.setItem('selectedImage', imageURL);
+
+                                // ไปหน้า ShopingCart.html
+                                window.location.href = 'ShopingCart.html';
+                            }
+                        </script>
+
+                    </div>
+                </div>
+
+        </div>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer>
+        <p>© 2025 FruitForYou. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
